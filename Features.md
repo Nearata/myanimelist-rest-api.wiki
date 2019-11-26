@@ -1,3 +1,5 @@
+The following are current features:
+
 - Anime
   - Characters
   - Clubs
