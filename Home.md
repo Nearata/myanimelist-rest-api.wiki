@@ -1,1 +1,1 @@
-## MyAnimeList REST API (unofficial)
+# MyAnimeList REST API (unofficial)
