@@ -5,3 +5,4 @@
   - [Type](https://github.com/Nearata/myanimelist-rest-api/wiki/Type)
   - [Score](https://github.com/Nearata/myanimelist-rest-api/wiki/Score)
   - [Status](https://github.com/Nearata/myanimelist-rest-api/wiki/Status)
+  - [Rated](https://github.com/Nearata/myanimelist-rest-api/wiki/Rated)
