@@ -7,3 +7,4 @@
   - [Status](https://github.com/Nearata/myanimelist-rest-api/wiki/Status)
   - [Producer](https://github.com/Nearata/myanimelist-rest-api/wiki/Producer)
   - [Rated](https://github.com/Nearata/myanimelist-rest-api/wiki/Rated)
+  - [Start & End Date](https://github.com/Nearata/myanimelist-rest-api/wiki/Start-&-End-Date)
