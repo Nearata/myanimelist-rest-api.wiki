@@ -9,3 +9,4 @@
   - [Rated](https://github.com/Nearata/myanimelist-rest-api/wiki/Rated)
   - [Start & End Date](https://github.com/Nearata/myanimelist-rest-api/wiki/Start-&-End-Date)
   - [Genres](https://github.com/Nearata/myanimelist-rest-api/wiki/Genres)
+  - [Genres exclude](https://github.com/Nearata/myanimelist-rest-api/wiki/Genres-exclude)
