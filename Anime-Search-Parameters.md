@@ -12,3 +12,5 @@
 |end_day|optional|
 |end_month|optional|
 |end_year|optional|
+|genres|optional|
+|genres_exclude|optional|
