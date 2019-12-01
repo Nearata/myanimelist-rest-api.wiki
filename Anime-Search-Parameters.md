@@ -14,3 +14,4 @@
 |end_year|optional|
 |genres|optional|
 |genres_exclude|optional|
+|columns|optional|
