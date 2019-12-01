@@ -13,6 +13,7 @@ The following are current features:
   - Reviews
   - Staff
   - Stats
+  - Top
 
 - Search
   - Anime
