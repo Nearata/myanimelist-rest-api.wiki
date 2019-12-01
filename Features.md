@@ -11,9 +11,7 @@ The following are current features:
   - Pictures
   - Recommendations
   - Reviews
+  - Search
   - Staff
   - Stats
   - Top
-
-- Search
-  - Anime
