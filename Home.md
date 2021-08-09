@@ -1,3 +1,3 @@
-## Introduction
+# Introduction
 
-MyAnimeList REST API (unofficial) is a API built for the website [MyAnimeList (MAL)](https://myanimelist.net).
+MyAnimeList REST API (unofficial) is a API built for the website [MyAnimeList](https://myanimelist.net).
