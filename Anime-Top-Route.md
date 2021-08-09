@@ -1,13 +1,13 @@
 ## URI Template
 
 ```text
-/top/anime?type={}&page_number={}
+/top/anime?type={}&page={}
 ```
 
 ## Example
 
 ```text
-/top/anime?type=all&page_number=1
+/top/anime?type=all&page=1
 ```
 
 ## Query Parameters
@@ -15,7 +15,7 @@
 |Option||
 |-|-|
 |type|required|
-|page_number|required|
+|page|required|
 
 ## Type Parameters
 
