@@ -1,6 +1,5 @@
 [Documentation](https://github.com/Nearata/myanimelist-rest-api/wiki)
 
-- [Features](https://github.com/Nearata/myanimelist-rest-api/wiki/Features)
 - Endpoints
   - [/anime/](https://github.com/Nearata/myanimelist-rest-api/wiki/Anime-route)
   - [/search/](https://github.com/Nearata/myanimelist-rest-api/wiki/Search-Route)
