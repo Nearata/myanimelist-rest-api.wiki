@@ -1,24 +1,33 @@
 ## URI Template
 
-``
-/top/{destination}/{type}/{page_number:int}
-``
+```text
+/top/anime?type={}&page_number={}
+```
 
-## Example usage
+## Example
 
-``
-{{scheme}}://{{address}}/top/anime/upcoming/1
-``
+```text
+/top/anime?type=all&page_number=1
+```
 
-## Table
+## Query Parameters
 
-|Destinations|Anime Types|
+|Option||
 |-|-|
-|`anime`|`all`|
-||`airing`|
-||`upcoming`|
-||`tv`|
-||`ova`|
-||`special`|
-||`bypopularity`|
-||`favorite`|
+|type|required|
+|page_number|required|
+
+## Type Parameters
+
+|Option|
+|-|
+|all (default)|
+|airing|
+|upcoming|
+|tv|
+|movie|
+|ova|
+|ona|
+|special|
+|bypopularity|
+|favorite|
