@@ -2,8 +2,8 @@
 
 - Endpoints
   - [/anime/](https://github.com/Nearata/myanimelist-rest-api/wiki/Anime-route)
-  - [/search/](https://github.com/Nearata/myanimelist-rest-api/wiki/Search-Route)
-  - [/top/](https://github.com/Nearata/myanimelist-rest-api/wiki/Top-Route)
+  - [/search/anime](https://github.com/Nearata/myanimelist-rest-api/wiki/Search-Route)
+  - [/top/anime](https://github.com/Nearata/myanimelist-rest-api/wiki/Top-Route)
 - [Anime Search Parameters](https://github.com/Nearata/myanimelist-rest-api/wiki/Anime-Search-Parameters)
   - [Type](https://github.com/Nearata/myanimelist-rest-api/wiki/Type)
   - [Score](https://github.com/Nearata/myanimelist-rest-api/wiki/Score)
