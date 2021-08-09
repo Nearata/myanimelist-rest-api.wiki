@@ -1,6 +1,6 @@
-|Parameter|Required|
+|Parameter||
 |-|-|
-|query|yes (min. 3 characters)|
+|query|required, min: 3|
 |type|optional|
 |score|optional|
 |status|optional|
