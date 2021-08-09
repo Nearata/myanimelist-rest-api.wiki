@@ -108,6 +108,7 @@ The ID is `56`.
 
 |Option|Value|
 |--|--|
+|All|0 (Default)|
 |Action|1|
 |Adventure|2|
 |Cars|3
@@ -151,3 +152,22 @@ The ID is `56`.
 |Thriller|40|
 |Seinen|41|
 |Josei|42|
+
+## Genre Exclude Options
+
+|Option|Value|
+|--|--|
+|Include genres selected|0 (default)|
+|Exclude genres selected|1|
+
+## Columns Options
+
+|Option|Value|
+|--|--|
+|Type|a|
+|Episodes|b|
+|Score|c|
+|Start Date|d|
+|End Date|e|
+|Members|f|
+|Rated|g|
