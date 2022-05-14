@@ -100,6 +100,7 @@ The ID is `56`.
 ## Dates Usage
 
 |Option|Description|
+|--|--|
 |start_year or end_year|4 digits|
 |start_month or end_month|Between `1` and `12`|
 |start_day or end_day|Between 1 and 31|
